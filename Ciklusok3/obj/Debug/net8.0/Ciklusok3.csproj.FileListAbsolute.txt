@@ -1,0 +1,14 @@
+C:\Users\BencsBSz\source\repos\Ciklusok3\Ciklusok3\bin\Debug\net8.0\Ciklusok3.exe
+C:\Users\BencsBSz\source\repos\Ciklusok3\Ciklusok3\bin\Debug\net8.0\Ciklusok3.deps.json
+C:\Users\BencsBSz\source\repos\Ciklusok3\Ciklusok3\bin\Debug\net8.0\Ciklusok3.runtimeconfig.json
+C:\Users\BencsBSz\source\repos\Ciklusok3\Ciklusok3\bin\Debug\net8.0\Ciklusok3.dll
+C:\Users\BencsBSz\source\repos\Ciklusok3\Ciklusok3\bin\Debug\net8.0\Ciklusok3.pdb
+C:\Users\BencsBSz\source\repos\Ciklusok3\Ciklusok3\obj\Debug\net8.0\Ciklusok3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\BencsBSz\source\repos\Ciklusok3\Ciklusok3\obj\Debug\net8.0\Ciklusok3.AssemblyInfoInputs.cache
+C:\Users\BencsBSz\source\repos\Ciklusok3\Ciklusok3\obj\Debug\net8.0\Ciklusok3.AssemblyInfo.cs
+C:\Users\BencsBSz\source\repos\Ciklusok3\Ciklusok3\obj\Debug\net8.0\Ciklusok3.csproj.CoreCompileInputs.cache
+C:\Users\BencsBSz\source\repos\Ciklusok3\Ciklusok3\obj\Debug\net8.0\Ciklusok3.dll
+C:\Users\BencsBSz\source\repos\Ciklusok3\Ciklusok3\obj\Debug\net8.0\refint\Ciklusok3.dll
+C:\Users\BencsBSz\source\repos\Ciklusok3\Ciklusok3\obj\Debug\net8.0\Ciklusok3.pdb
+C:\Users\BencsBSz\source\repos\Ciklusok3\Ciklusok3\obj\Debug\net8.0\Ciklusok3.genruntimeconfig.cache
+C:\Users\BencsBSz\source\repos\Ciklusok3\Ciklusok3\obj\Debug\net8.0\ref\Ciklusok3.dll
